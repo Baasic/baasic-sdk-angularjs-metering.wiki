@@ -1,6 +1,6 @@
-## Templating Module
+## Metering Module
 
-Baasic AngularJS templating services and their functions can be found below. For further details please check the [API documentation](../../baasic-rest-api/wiki).
+Baasic AngularJS metering services and their functions can be found below. For further details please check the [API documentation](../../baasic-rest-api/wiki).
 
 ### SDK Documentation
 * [Baasic Application Settings SDK Documentation](../../baasic-sdk-angularjs-app-settings/wiki)
