@@ -1,6 +1,5 @@
 **Baasic Metering Navigation**
 
- * [Home](home)
  * [baasicMetering.moduleDefinition](baasicMetering.moduleDefinition)
 
 * services
